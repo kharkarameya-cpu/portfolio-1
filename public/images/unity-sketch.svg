@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none" role="img" aria-label="Unity Gameplay Loop schematic">
+  <rect width="1200" height="720" fill="#FAF8F3"/>
+  <defs>
+    <pattern id="grid-u" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#1C1C28" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#grid-u)"/>
+  <g stroke="#1C1C28" stroke-width="2" opacity="0.55">
+    <circle cx="54" cy="54" r="11"/><line x1="54" y1="36" x2="54" y2="72"/><line x1="36" y1="54" x2="72" y2="54"/>
+    <circle cx="1146" cy="54" r="11"/><line x1="1146" y1="36" x2="1146" y2="72"/><line x1="1128" y1="54" x2="1164" y2="54"/>
+  </g>
+  <text x="92" y="61" fill="#1C1C28" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="2.2" opacity="0.72">UNITY / C# GAMEPLAY LOOP · GDA CRCE</text>
+  <text x="1110" y="61" fill="#1C1C28" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.6" text-anchor="end" opacity="0.55">PLATE 04</text>
+  <circle cx="600" cy="340" r="158" fill="#2447C6" fill-opacity="0.08" stroke="#2447C6" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="600" y="334" fill="#1C1C28" font-family="system-ui, sans-serif" font-size="22" font-weight="800" text-anchor="middle">FRAME LOOP</text>
+  <text x="600" y="364" fill="#58586E" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4" text-anchor="middle">UNITY · C#</text>
+  <rect x="460" y="128" width="280" height="96" rx="4" fill="#FFFDF9" stroke="#1C1C28" stroke-width="3"/>
+  <rect x="460" y="128" width="12" height="96" fill="#2447C6"/>
+  <text x="492" y="166" fill="#58586E" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">01 · INPUT</text>
+  <text x="492" y="200" fill="#1C1C28" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Player Controls</text>
+  <rect x="780" y="292" width="290" height="96" rx="4" fill="#FFFDF9" stroke="#1C1C28" stroke-width="3"/>
+  <rect x="780" y="292" width="12" height="96" fill="#F2545B"/>
+  <text x="812" y="330" fill="#58586E" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">02 · STATE</text>
+  <text x="812" y="364" fill="#1C1C28" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Movement &amp; Combat</text>
+  <rect x="460" y="456" width="280" height="96" rx="4" fill="#FFFDF9" stroke="#1C1C28" stroke-width="3"/>
+  <rect x="460" y="456" width="12" height="96" fill="#E9B44C"/>
+  <text x="492" y="494" fill="#58586E" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">03 · FEEDBACK</text>
+  <text x="492" y="528" fill="#1C1C28" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Animation Hooks</text>
+  <rect x="128" y="292" width="290" height="96" rx="4" fill="#FFFDF9" stroke="#1C1C28" stroke-width="3"/>
+  <rect x="128" y="292" width="12" height="96" fill="#1C1C28"/>
+  <text x="160" y="330" fill="#58586E" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">04 · WORLD</text>
+  <text x="160" y="364" fill="#1C1C28" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Scene Triggers</text>
+  <text x="74" y="616" fill="#58586E" font-family="Georgia, serif" font-size="17" font-style="italic">Scope diagram — approved gameplay clips and build titles added as cleared for public release.</text>
+</svg>

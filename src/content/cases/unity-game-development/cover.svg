@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#0B0D10"/>
+  <defs>
+    <pattern id="g3" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#1E2631" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow3" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#C7F36B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0D10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g3)"/>
+  <rect width="1200" height="720" fill="url(#glow3)"/>
+  <rect x="86" y="84" width="1028" height="552" rx="20" fill="#141820" stroke="#29313C" stroke-width="2"/>
+  <!-- Viewport frame -->
+  <rect x="122" y="120" width="698" height="480" rx="14" fill="#0F1319" stroke="#2A3340"/>
+  <!-- Perspective floor grid -->
+  <path d="M122 440 L820 440 M122 490 L820 490 M122 548 L820 548" stroke="#242E3B" stroke-width="1.2"/>
+  <path d="M471 360 L122 600 M471 360 L260 600 M471 360 L471 600 M471 360 L682 600 M471 360 L820 600" stroke="#242E3B" stroke-width="1.2"/>
+  <!-- Isometric geometric cube / engine gizmo -->
+  <polygon points="471,218 575,278 471,338 367,278" fill="#1B222C" stroke="#C7F36B" stroke-width="2.2"/>
+  <polygon points="367,278 471,338 471,446 367,386" fill="#141820" stroke="#70C9D4" stroke-width="2"/>
+  <polygon points="575,278 471,338 471,446 575,386" fill="#10151C" stroke="#C7F36B" stroke-opacity="0.7" stroke-width="2"/>
+  <!-- Axis gizmo -->
+  <line x1="471" y1="338" x2="471" y2="176" stroke="#C7F36B" stroke-width="2.5"/>
+  <polygon points="471,168 464,182 478,182" fill="#C7F36B"/>
+  <line x1="471" y1="338" x2="626" y2="416" stroke="#70C9D4" stroke-width="2.5"/>
+  <text x="150" y="156" fill="#A2AAB6" font-family="monospace" font-size="13" letter-spacing="1.4">SCENE VIEWPORT · UNITY / C#</text>
+  <!-- Inspector panel -->
+  <rect x="846" y="120" width="232" height="480" rx="14" fill="#1B222C" stroke="#29313C"/>
+  <text x="872" y="158" fill="#C7F36B" font-family="monospace" font-size="12" letter-spacing="1.4">SYSTEM MODULES</text>
+  <rect x="872" y="182" width="180" height="48" rx="8" fill="#141820" stroke="#29313C"/>
+  <text x="890" y="211" fill="#F2F4F7" font-family="monospace" font-size="12">PlayerMovement.cs</text>
+  <rect x="872" y="246" width="180" height="48" rx="8" fill="#141820" stroke="#29313C"/>
+  <text x="890" y="275" fill="#F2F4F7" font-family="monospace" font-size="12">CombatController.cs</text>
+  <rect x="872" y="310" width="180" height="48" rx="8" fill="#141820" stroke="#29313C"/>
+  <text x="890" y="339" fill="#F2F4F7" font-family="monospace" font-size="12">InteractionRay.cs</text>
+  <rect x="872" y="374" width="180" height="48" rx="8" fill="#141820" stroke="#29313C"/>
+  <text x="890" y="403" fill="#F2F4F7" font-family="monospace" font-size="12">AnimStateLink.cs</text>
+  <rect x="872" y="458" width="180" height="110" rx="10" fill="#11161D" stroke="#29313C" stroke-dasharray="5 5"/>
+  <text x="890" y="492" fill="#A2AAB6" font-family="monospace" font-size="11">SCOPE NOTE</text>
+  <text x="890" y="518" fill="#70C9D4" font-family="monospace" font-size="11">Illustrative module</text>
+  <text x="890" y="538" fill="#70C9D4" font-family="monospace" font-size="11">diagram — GDA / Unity</text>
+</svg>

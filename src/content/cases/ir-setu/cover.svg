@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#0B0D10"/>
+  <defs>
+    <pattern id="g-ir" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#1E2631" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-ir" cx="68%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#C7F36B" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#70C9D4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0D10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g-ir)"/>
+  <rect width="1200" height="720" fill="url(#glow-ir)"/>
+  <rect x="76" y="72" width="1048" height="576" rx="22" fill="#141820" stroke="#29313C" stroke-width="2"/>
+  <!-- Top Bar -->
+  <line x1="76" y1="130" x2="1124" y2="130" stroke="#29313C" stroke-width="1.5"/>
+  <circle cx="114" cy="101" r="6" fill="#C7F36B"/>
+  <text x="134" y="106" fill="#F2F4F7" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.6">IR-SETU · BLOCK PLANNER</text>
+  <rect x="854" y="86" width="236" height="30" rx="15" fill="#1B222C" stroke="#29313C"/>
+  <circle cx="876" cy="101" r="4" fill="#70C9D4"/>
+  <text x="890" y="105" fill="#70C9D4" font-family="monospace" font-size="11">SIH26027 · PROTOTYPE</text>
+
+  <!-- Corridor / Schedule Timeline Panel -->
+  <rect x="112" y="164" width="690" height="302" rx="14" fill="#0F1319" stroke="#242C36"/>
+  <text x="138" y="198" fill="#A2AAB6" font-family="monospace" font-size="12" letter-spacing="1.4">SHADOW-WINDOW SCHEDULING · SCHEMATIC</text>
+
+  <!-- Track horizontal rails -->
+  <line x1="138" y1="252" x2="774" y2="252" stroke="#242E3B" stroke-width="2"/>
+  <line x1="138" y1="312" x2="774" y2="312" stroke="#242E3B" stroke-width="2"/>
+  <line x1="138" y1="372" x2="774" y2="372" stroke="#242E3B" stroke-width="2"/>
+  <line x1="138" y1="432" x2="774" y2="432" stroke="#242E3B" stroke-width="2"/>
+
+  <!-- Time grid vertical lines -->
+  <line x1="250" y1="224" x2="250" y2="448" stroke="#1D2530" stroke-dasharray="4 6"/>
+  <line x1="380" y1="224" x2="380" y2="448" stroke="#1D2530" stroke-dasharray="4 6"/>
+  <line x1="510" y1="224" x2="510" y2="448" stroke="#1D2530" stroke-dasharray="4 6"/>
+  <line x1="640" y1="224" x2="640" y2="448" stroke="#1D2530" stroke-dasharray="4 6"/>
+
+  <!-- Scheduled block intervals -->
+  <rect x="168" y="236" width="150" height="32" rx="8" fill="#C7F36B" fill-opacity="0.16" stroke="#C7F36B" stroke-width="1.8"/>
+  <text x="184" y="256" fill="#C7F36B" font-family="monospace" font-size="11">BLK-01 · HIGH</text>
+
+  <rect x="394" y="236" width="194" height="32" rx="8" fill="#1B222C" stroke="#70C9D4" stroke-width="1.6"/>
+  <text x="410" y="256" fill="#70C9D4" font-family="monospace" font-size="11">TRAIN TRAFFIC WINDOW</text>
+
+  <rect x="278" y="296" width="212" height="32" rx="8" fill="#70C9D4" fill-opacity="0.15" stroke="#70C9D4" stroke-width="1.8"/>
+  <text x="294" y="316" fill="#F2F4F7" font-family="monospace" font-size="11">CORRIDOR CLUSTER A</text>
+
+  <rect x="546" y="296" width="186" height="32" rx="8" fill="#C7F36B" fill-opacity="0.14" stroke="#C7F36B" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="562" y="316" fill="#C7F36B" font-family="monospace" font-size="11">SHADOW WINDOW</text>
+
+  <rect x="196" y="356" width="128" height="32" rx="8" fill="#1B222C" stroke="#394454" stroke-width="1.5"/>
+  <text x="212" y="376" fill="#A2AAB6" font-family="monospace" font-size="11">CREW ALLOC</text>
+
+  <rect x="440" y="356" width="234" height="32" rx="8" fill="#C7F36B" fill-opacity="0.18" stroke="#C7F36B" stroke-width="1.8"/>
+  <text x="458" y="376" fill="#F2F4F7" font-family="monospace" font-size="11">CP-SAT FEASIBLE SLOT</text>
+
+  <rect x="330" y="416" width="256" height="26" rx="7" fill="#1B222C" stroke="#70C9D4" stroke-opacity="0.65" stroke-width="1.4"/>
+  <text x="348" y="433" fill="#70C9D4" font-family="monospace" font-size="10">DISPATCHER REVIEW &amp; APPROVAL</text>
+
+  <!-- Right Column: Pipeline Modules -->
+  <rect x="830" y="164" width="258" height="302" rx="14" fill="#1B222C" stroke="#29313C"/>
+  <text x="856" y="198" fill="#C7F36B" font-family="monospace" font-size="12" letter-spacing="1.4">DECISION PIPELINE</text>
+  <rect x="856" y="218" width="206" height="36" rx="8" fill="#141820" stroke="#29313C"/>
+  <text x="872" y="241" fill="#F2F4F7" font-family="monospace" font-size="11">1 · Defect &amp; Timetable Ingest</text>
+  <rect x="856" y="264" width="206" height="36" rx="8" fill="#141820" stroke="#29313C"/>
+  <text x="872" y="287" fill="#F2F4F7" font-family="monospace" font-size="11">2 · Risk &amp; Duration ML</text>
+  <rect x="856" y="310" width="206" height="36" rx="8" fill="#141820" stroke="#29313C"/>
+  <text x="872" y="333" fill="#F2F4F7" font-family="monospace" font-size="11">3 · Priority Score (0–100)</text>
+  <rect x="856" y="356" width="206" height="36" rx="8" fill="#141820" stroke="#70C9D4" stroke-opacity="0.6"/>
+  <text x="872" y="379" fill="#70C9D4" font-family="monospace" font-size="11">4 · OR-Tools CP-SAT Plan</text>
+  <rect x="856" y="402" width="206" height="36" rx="8" fill="#141820" stroke="#C7F36B" stroke-opacity="0.6"/>
+  <text x="872" y="425" fill="#C7F36B" font-family="monospace" font-size="11">5 · Impact Sim &amp; Approval</text>
+
+  <!-- Bottom Row: Repo-reported Demo Evaluation Strip -->
+  <rect x="112" y="492" width="230" height="118" rx="14" fill="#0F1319" stroke="#29313C"/>
+  <text x="138" y="528" fill="#A2AAB6" font-family="monospace" font-size="11">RISK ROC-AUC</text>
+  <text x="138" y="568" fill="#C7F36B" font-family="monospace" font-size="32" font-weight="700">0.766</text>
+  <text x="138" y="592" fill="#7B8494" font-family="monospace" font-size="10">5-fold chronological · demo</text>
+
+  <rect x="360" y="492" width="230" height="118" rx="14" fill="#0F1319" stroke="#29313C"/>
+  <text x="386" y="528" fill="#A2AAB6" font-family="monospace" font-size="11">OVERRUN ROC-AUC</text>
+  <text x="386" y="568" fill="#70C9D4" font-family="monospace" font-size="32" font-weight="700">0.780</text>
+  <text x="386" y="592" fill="#7B8494" font-family="monospace" font-size="10">repo report · synthetic data</text>
+
+  <rect x="608" y="492" width="230" height="118" rx="14" fill="#0F1319" stroke="#29313C"/>
+  <text x="634" y="528" fill="#A2AAB6" font-family="monospace" font-size="11">DURATION R²</text>
+  <text x="634" y="568" fill="#F2F4F7" font-family="monospace" font-size="32" font-weight="700">0.993</text>
+  <text x="634" y="592" fill="#7B8494" font-family="monospace" font-size="10">non-production estimate</text>
+
+  <rect x="856" y="492" width="232" height="118" rx="14" fill="#0F1319" stroke="#29313C"/>
+  <text x="882" y="528" fill="#A2AAB6" font-family="monospace" font-size="11">PIPELINE RUNTIME</text>
+  <text x="882" y="568" fill="#C7F36B" font-family="monospace" font-size="30" font-weight="700">~91.4ms</text>
+  <text x="882" y="592" fill="#7B8494" font-family="monospace" font-size="10">0 violations in eval run</text>
+</svg>

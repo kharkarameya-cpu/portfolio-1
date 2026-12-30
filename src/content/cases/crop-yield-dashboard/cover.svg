@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#0B0D10"/>
+  <defs>
+    <pattern id="g2" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#1E2631" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow2" cx="28%" cy="68%" r="55%">
+      <stop offset="0%" stop-color="#70C9D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B0D10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="area2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#70C9D4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#70C9D4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g2)"/>
+  <rect width="1200" height="720" fill="url(#glow2)"/>
+  <rect x="86" y="84" width="1028" height="552" rx="20" fill="#141820" stroke="#29313C" stroke-width="2"/>
+  <!-- Top axis header -->
+  <text x="128" y="138" fill="#A2AAB6" font-family="monospace" font-size="14" letter-spacing="1.6">YIELD ANALYSIS PIPELINE · SCHEMATIC</text>
+  <rect x="920" y="118" width="148" height="28" rx="14" fill="#1B222C" stroke="#29313C"/>
+  <circle cx="940" cy="132" r="4" fill="#70C9D4"/>
+  <text x="954" y="136" fill="#F2F4F7" font-family="monospace" font-size="11">ILLUSTRATIVE</text>
+  <!-- Plot area -->
+  <rect x="128" y="176" width="676" height="398" rx="14" fill="#0F1319" stroke="#242C36"/>
+  <line x1="168" y1="244" x2="764" y2="244" stroke="#202833" stroke-dasharray="4 6"/>
+  <line x1="168" y1="322" x2="764" y2="322" stroke="#202833" stroke-dasharray="4 6"/>
+  <line x1="168" y1="400" x2="764" y2="400" stroke="#202833" stroke-dasharray="4 6"/>
+  <line x1="168" y1="478" x2="764" y2="478" stroke="#202833" stroke-dasharray="4 6"/>
+  <!-- Area & trend lines (purely illustrative curves, no fake numeric labels) -->
+  <path d="M168 486 L252 442 L336 456 L420 374 L504 342 L588 308 L672 256 L764 234 L764 522 L168 522 Z" fill="url(#area2)"/>
+  <path d="M168 486 L252 442 L336 456 L420 374 L504 342 L588 308 L672 256 L764 234" stroke="#70C9D4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 498 L252 468 L336 436 L420 412 L504 372 L588 338 L672 294 L764 270" stroke="#C7F36B" stroke-width="2" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <circle cx="420" cy="374" r="6" fill="#0B0D10" stroke="#70C9D4" stroke-width="3"/>
+  <circle cx="672" cy="256" r="6" fill="#0B0D10" stroke="#C7F36B" stroke-width="3"/>
+  <!-- Side panel bar motifs -->
+  <rect x="836" y="176" width="232" height="190" rx="14" fill="#1B222C" stroke="#29313C"/>
+  <text x="862" y="212" fill="#A2AAB6" font-family="monospace" font-size="12" letter-spacing="1.2">FEATURES</text>
+  <rect x="862" y="242" width="180" height="10" rx="5" fill="#29313C"/>
+  <rect x="862" y="242" width="136" height="10" rx="5" fill="#C7F36B" fill-opacity="0.85"/>
+  <rect x="862" y="276" width="180" height="10" rx="5" fill="#29313C"/>
+  <rect x="862" y="276" width="108" height="10" rx="5" fill="#70C9D4" fill-opacity="0.85"/>
+  <rect x="862" y="310" width="180" height="10" rx="5" fill="#29313C"/>
+  <rect x="862" y="310" width="84" height="10" rx="5" fill="#F2F4F7" fill-opacity="0.45"/>
+  <rect x="836" y="388" width="232" height="186" rx="14" fill="#0F1319" stroke="#242C36"/>
+  <text x="862" y="424" fill="#A2AAB6" font-family="monospace" font-size="12" letter-spacing="1.2">STAGES</text>
+  <rect x="862" y="448" width="180" height="28" rx="6" fill="#1B222C"/>
+  <rect x="862" y="486" width="180" height="28" rx="6" fill="#1B222C"/>
+  <rect x="862" y="524" width="180" height="28" rx="6" fill="#1B222C" stroke="#70C9D4" stroke-opacity="0.5"/>
+  <text x="876" y="467" fill="#F2F4F7" font-family="monospace" font-size="11">1 · INGEST &amp; CLEAN</text>
+  <text x="876" y="505" fill="#F2F4F7" font-family="monospace" font-size="11">2 · EXPLORE &amp; MODEL</text>
+  <text x="876" y="543" fill="#70C9D4" font-family="monospace" font-size="11">3 · DASHBOARD VIEW</text>
+</svg>
